@@ -1,0 +1,42 @@
+{
+  "name": "roberts-contracts",
+  "description": "Opinionated Smart Contract Library for Solidity",
+  "version": "5.4.0",
+  "private": true,
+  "files": [
+    "/contracts/**/*.sol",
+    "!/contracts/mocks/**/*"
+  ],
+  "scripts": {
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/roberts/contracts.git"
+  },
+  "keywords": [
+    "solidity",
+    "ethereum",
+    "smart",
+    "contracts",
+    "security",
+    "erc20"
+  ],
+  "author": "Roberts Contracts <contracts@drewroberts.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/roberts/contracts/issues"
+  },
+  "homepage": "https://drewroberts.com",
+  "devDependencies": {
+  },
+  "lint-staged": {
+    "*.{js,ts}": [
+      "prettier --log-level warn --ignore-path .gitignore --check",
+      "eslint"
+    ],
+    "*.sol": [
+      "prettier --log-level warn --ignore-path .gitignore --check",
+      "solhint"
+    ]
+  }
+}
