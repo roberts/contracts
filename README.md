@@ -4,7 +4,7 @@
 [![GitPOAPs](https://public-api.gitpoap.io/v1/repo/roberts/contracts/badge)](https://www.gitpoap.io/gh/roberts/contracts)
 [![Docs](https://img.shields.io/badge/docs-%F0%9F%93%84-yellow)](https://docs.openzeppelin.com/contracts)
 
-**Opinionated Smart Contract Library for Solidity** Build on Open
+**Opinionated Smart Contract Library for Solidity**
 
  * Opinionated implementations of standards like [ERC20](https://docs.openzeppelin.com/contracts/erc20) & [ERC721](https://docs.openzeppelin.com/contracts/erc721).
  * Flexible [role-based permissioning](https://docs.openzeppelin.com/contracts/access-control) scheme.
